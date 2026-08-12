@@ -1,0 +1,19 @@
+[config_v1]
+	#Banned mobs (ex: "minecraft:creeper", "minecraft:zombie"
+	bannedMobs = ["minecraft:ocelot"]
+	#Global mob spawn rate entries overrides natural and world-gen spawn rate entries (0.0–1.0, empty = default 1.0)
+	spawnRates = []
+	#Natural spawn rates (0.0–1.0, empty = default 1.0)
+	naturalSpawnRates = []
+	#Chunk-gen spawn rates (0.0–1.0, empty = default 1.0)
+	worldGenSpawnRates = []
+	#Per-dimension banned mobs.
+	#Format:
+	#minecraft:overworld=minecraft:creeper,minecraft:zombie
+	#minecraft:the_nether=minecraft:ghast
+	#
+	dimensionBannedMobs = []
+
+	[config_v1.spawn_caps_config_v1]
+		#Per‑category spawn caps (ex: "monster=70", "creature=10"). Values outside 0–10000 are ignored.
+		spawnCaps = ["water_creature=5", "underground_water_creature=5", "ambient=15", "axolotls=5", "creature=10", "water_ambient=20", "monster=70"]

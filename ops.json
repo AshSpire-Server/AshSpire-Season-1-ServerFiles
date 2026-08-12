@@ -1,0 +1,44 @@
+[
+  {
+    "uuid": "0720ca14-7414-48c3-b835-bd1d3b0393bb",
+    "name": "ItzByc",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "c3c11a89-9911-441f-b75a-0e8364be52aa",
+    "name": "JollyRancherXVII",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "439919db-09f5-4c99-9555-b689778636c1",
+    "name": "ConJaBz",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "171ad5a1-4043-4574-be6c-0d03383430d6",
+    "name": "Phobisch_GurkeYT",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "80577f80-dee1-49a2-87bb-169e0a2c54b1",
+    "name": "11Cosmic_Cloud11",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "e8d4c74d-1b99-4090-bc4a-1642cca7ecbb",
+    "name": "DLBM666_",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "70c0ef50-4190-4ad4-949e-bb2ab9fb9d9e",
+    "name": "Bonskiii_",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

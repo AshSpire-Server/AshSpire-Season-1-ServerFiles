@@ -1,0 +1,6 @@
+{
+  "updateInterval": 6000,
+  "markerMinY": 75.0,
+  "markerMaxY": 75.0,
+  "depthTest": false
+}
